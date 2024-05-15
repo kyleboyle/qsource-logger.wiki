@@ -15,7 +15,7 @@ There are various types of logging activities can be logged using this mode due 
 
 ## General Serial Logging
 
-A generic contest to be used when incremental serial numbers are exchanged. Additional entry fields like `comment` can be added. Points and multipliers are not tracked.
+A generic contest to be used when incremental serial numbers are exchanged. Additional entry fields like `comment` can be added. Points and multipliers are not tracked. The Contest Settings must define a sent exchange value which includes the `001` string signifying where in the sent exchange the serial number should be placed. The `srx_string` contest field is used to record the exchange received from the calling station.
 
 ## VHF General logging
 
